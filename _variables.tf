@@ -53,3 +53,9 @@ variable "log_retention_in_days" {
   type        = number
   default     = 30
 }
+
+variable "desired_count" {
+  description = "Desired count'."
+  type        = number
+  default     = 1
+}
